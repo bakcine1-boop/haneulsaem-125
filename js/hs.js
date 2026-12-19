@@ -85,7 +85,7 @@
     const fc = img.closest('figure')?.querySelector('figcaption');
     if (fc) { const bb = fc.querySelector('b'); lbCap.textContent = bb ? bb.textContent.trim() + ' · ' + fc.textContent.replace(bb.textContent, '').trim() : fc.textContent.trim(); } else lbCap.textContent = img.alt;
     lbImg.style.setProperty('--lbw', '');
-    lbImg.onload = () => { const w = Math.round(lbImg.naturalWidth * 1.6); lbImg.style.setProperty('--lbw', w + 'px'); };
+    lbImg.onload = () => { const w = lbImg.naturalWidth; lbImg.style.setProperty('--lbw', w + 'px'); };
     lb.hidden = false; document.body.style.overflow = 'hidden'; $('.lb-x').focus();
   };
   const closeLb = () => { lb.hidden = true; document.body.style.overflow = ''; lbImg.removeAttribute('src'); lbImg.remove(); if (lastFocus) lastFocus.focus(); };
@@ -130,7 +130,8 @@
 
   /* countdown to 2028-07-06 (KST) */
   const target = new Date('2028-07-06T00:00:00+09:00').getTime();
-  const days = Math.ceil((target - Date.now()) / 86400000);
+  const kst = new Date(Date.now() + 9 * 3600000); const today0 = Date.UTC(kst.getUTCFullYear(), kst.getUTCMonth(), kst.getUTCDate()) - 9 * 3600000;
+  const days = Math.round((target - today0) / 86400000);
   const txt = days > 0 ? days : (days === 0 ? 'D-Day' : '125');
   ['#dday', '#dday0'].forEach(s => { const el = $(s); if (el) el.textContent = txt; });
   const lbl = $('#ddayLbl'); if (days <= 0 && lbl) lbl.textContent = '창립 125주년을 맞았습니다';

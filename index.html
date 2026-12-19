@@ -20,8 +20,8 @@
 <meta name="twitter:image" content="https://haneulsaem.churchhistory.kr/img/og_share.jpg">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/KoPubBatang/KoPubBatang.css">
-<link rel="stylesheet" href="css/hs.css?v=1">
+<link rel="preload" href="fonts/HCRBatang-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/hs.css?v=6">
 <link rel="preload" as="image" href="img/hero.webp">
 </head>
 <body>
@@ -73,16 +73,11 @@
     <dl class="hero-meta rv d3">
       <div><dt>근원</dt><dd>1903. 7. 6.</dd></div>
       <div><dt>만 125년</dt><dd>2028. 7. 6.</dd></div>
-      <div><dt>남은 날</dt><dd><span id="dday0">566</span>일</dd></div>
+      <div><dt>남은 날</dt><dd><span id="dday0">565</span>일</dd></div>
     </dl>
   </div>
   <div class="hero-well" aria-hidden="false">
-    <svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true">
-      <circle cx="500" cy="500" r="330"/><circle cx="500" cy="500" r="395"/><circle cx="500" cy="500" r="462"/>
-      <circle class="w" cx="500" cy="500" r="330"/><circle class="w" cx="500" cy="500" r="330"/>
-      <text x="500" y="122" text-anchor="middle">二〇二八</text>
-      <text x="500" y="895" text-anchor="middle">一九〇三</text>
-    </svg>
+    <svg class="rings" viewBox="0 0 1000 1000" aria-hidden="true"><circle cx="500" cy="500" r="356"/></svg>
     <figure class="mouth">
       <picture><source media="(max-width:760px)" srcset="img/hero_m.webp"><img src="img/hero.webp" alt="천안 구룡동 하늘샘교회의 둥근 지붕 본관과 철골 탑, 주변 들판을 내려다본 사진"></picture>
     </figure>
@@ -101,7 +96,7 @@
       <p class="rv d2">2028년 7월 6일은 교단 교회주소록에 적힌 설립일로부터 만 125년이 되는 날입니다. 교회 홈페이지 ‘교회역사’ 화보에 남은 옛 사진 서른여 장과 열다섯 분의 목회자 초상, 공개 기사와 영상으로 125년을 한 자리에 모았습니다.</p>
     </div>
     <figure class="pro-photo rv d1">
-      <img src="img/pastor.webp?v=2" alt="강단에서 말씀을 전하는 이성수 담임목사" loading="lazy">
+      <img class="half" style="width:320px" src="img/pastor.webp?v=2" alt="강단에서 말씀을 전하는 이성수 담임목사" loading="lazy">
       <figcaption>이성수 담임목사(기독교대한감리회 충청연회 감독) · 당당뉴스 2026. 11. 감독 시무예배 보도 사진</figcaption>
     </figure>
   </div>
@@ -131,22 +126,22 @@
     <li><p class="d">1916</p><h3>사직동 제1성전</h3><p>안창호 목사 부임과 함께 첫 예배당을 세웠다고 교회는 기록합니다.</p></li>
     <li class="hl"><p class="d">1919. 3. 29.</p><h3>천안읍내장터의 만세</h3><p>안창호 목사와 교인들이 주도했다고 교회가 서술하는 날입니다.</p></li>
     <li><p class="d">1922</p><h3>유치원을 열다</h3><p>제일유치원(당시 천안유치원). 1944년 졸업앨범에 ‘제23회’가 적혀 있습니다.</p></li>
-    <li><figure><img src="img/a/a1930.webp" alt="1930년 피도스 선교사 부흥집회에 모인 교인들" loading="lazy"></figure><p class="d">1930</p><h3>피도스 선교사 부흥집회</h3><p>화보의 가장 이른 단체 사진 가운데 하나입니다.</p></li>
-    <li><figure><img src="img/a/a1940.webp" alt="1940년 조선감리회 중부연회 천안지방사경회 단체 사진" loading="lazy"></figure><p class="d">1940. 1.</p><h3>천안지방사경회</h3><p>조선감리회 중부연회 천안지방 교인들이 모여 성경을 공부했습니다.</p></li>
-    <li><figure><img src="img/w1942.webp" alt="1942년 교회당에서 올린 신식 결혼식" loading="lazy"></figure><p class="d">1942. 3. 13.</p><h3>교회당의 신식 결혼식</h3><p>화보는 이 결혼식을 천안의 첫 신식 결혼식으로 소개합니다(교회 설명).</p></li>
+    <li><p class="d">1930</p><h3>피도스 선교사 부흥집회</h3><p>화보의 가장 이른 단체 사진 가운데 하나입니다.</p></li>
+    <li><p class="d">1940. 1.</p><h3>천안지방사경회</h3><p>조선감리회 중부연회 천안지방 교인들이 모여 성경을 공부했습니다.</p></li>
+    <li><p class="d">1942. 3. 13.</p><h3>교회당의 신식 결혼식</h3><p>화보는 이 결혼식을 천안의 첫 신식 결혼식으로 소개합니다(교회 설명).</p></li>
     <li><p class="d">1950</p><h3>문화동 109번지</h3><p>빨간 벽돌 2층 예배당. 화보가 ‘제2성전시대’라 부르는 시기의 시작입니다.</p></li>
-    <li><figure><img src="img/a/a1953.webp" alt="1953년 천안성실고등공민학교 교직원과 학생 단체 사진" loading="lazy"></figure><p class="d">1953. 5. 15.</p><h3>성실고등공민학교</h3><p>교회 연혁은 지금의 천성중·경영정보고로 이어진 학교를 교회가 세웠다고 적습니다.</p></li>
+    <li><p class="d">1953. 5. 15.</p><h3>성실고등공민학교</h3><p>교회 연혁은 지금의 천성중·경영정보고로 이어진 학교를 교회가 세웠다고 적습니다.</p></li>
     <li><p class="d">1964</p><h3>청년관 신축</h3><p>천안 YMCA, 천안청년회의소 설립에 교회가 앞장섰다고 연혁은 기록합니다.</p></li>
-    <li><figure><img src="img/a/a1973t.webp" alt="1973년 제3성전 입당예배 테이프 커팅 직전 모습" loading="lazy"></figure><p class="d">1973</p><h3>제3성전 입당</h3><p>입당예배 테이프 커팅을 앞둔 장면이 컬러 사진으로 남았습니다.</p></li>
+    <li><p class="d">1973</p><h3>제3성전 입당</h3><p>입당예배 테이프 커팅을 앞둔 장면이 컬러 사진으로 남았습니다.</p></li>
     <li><p class="d">1981</p><h3>제4성전시대</h3><p>연건평 1,800평, 3,000석 대성전의 꿈을 품은 시기라고 교회는 적습니다.</p></li>
-    <li><figure><img src="img/a/a1985.webp" alt="1985년 제일유치원 가을운동회 본부석" loading="lazy"></figure><p class="d">1985. 10.</p><h3>제일유치원 가을운동회</h3><p>1922년에 연 유치원이 이어지고 있었다는 기록입니다.</p></li>
-    <li><figure><img src="img/a/a1992p.webp" alt="1992년 필리핀 선교지 탐방단 단체 사진" loading="lazy"></figure><p class="d">1992. 1.</p><h3>필리핀 선교지 탐방</h3><p>같은 해 5월 한·비 연합기도성회가 대성전에서 열렸습니다.</p></li>
-    <li class="hl2"><figure><img src="img/a/a1997.webp" alt="1997년 대명교회 창립예배에서 찬양하는 교인들" loading="lazy"></figure><p class="d">1997. 9.</p><h3>대명교회 창립</h3><p>이성수 목사가 개척한 또 하나의 물줄기입니다.</p></li>
-    <li class="hl2"><figure><img src="img/a/a2000.webp" alt="2000년 원로목사 추대 및 부임 축하예배" loading="lazy"></figure><p class="d">2000. 4. 2.</p><h3>원로목사 추대·부임 축하예배</h3><p>이성수 목사가 부임하고 두 교회가 하나가 되었습니다.</p></li>
-    <li><figure><img src="img/a/a2007.webp" alt="2007년 구룡동 새 성전 기공예배에서 첫 삽을 뜨는 사람들" loading="lazy"></figure><p class="d">2007</p><h3>구룡동 기공예배</h3><p>화보 캡션의 당시 이름은 ‘천안제일레포츠문화교회’였습니다.</p></li>
-    <li><figure><img src="img/a/a2008l.webp" alt="2008년 10월 26일 문화동 성전 마지막 예배" loading="lazy"></figure><p class="d">2008. 10. 26.</p><h3>문화동 성전 마지막 예배</h3><p>그달 구룡동에 입당하며 하늘샘교회라는 이름을 지었습니다.</p></li>
+    <li><p class="d">1985. 10.</p><h3>제일유치원 가을운동회</h3><p>1922년에 연 유치원이 이어지고 있었다는 기록입니다.</p></li>
+    <li><p class="d">1992. 1.</p><h3>필리핀 선교지 탐방</h3><p>같은 해 5월 한·비 연합기도성회가 대성전에서 열렸습니다.</p></li>
+    <li class="hl2"><p class="d">1997. 9.</p><h3>대명교회 창립</h3><p>이성수 목사가 개척한 또 하나의 물줄기입니다.</p></li>
+    <li class="hl2"><p class="d">2000. 4. 2.</p><h3>원로목사 추대·부임 축하예배</h3><p>이성수 목사가 부임하고 두 교회가 하나가 되었습니다.</p></li>
+    <li><p class="d">2007</p><h3>구룡동 기공예배</h3><p>화보 캡션의 당시 이름은 ‘천안제일레포츠문화교회’였습니다.</p></li>
+    <li><p class="d">2008. 10. 26.</p><h3>문화동 성전 마지막 예배</h3><p>그달 구룡동에 입당하며 하늘샘교회라는 이름을 지었습니다.</p></li>
     <li><p class="d">2025. 11. 14.</p><h3>천기총 정기총회</h3><p>천안시기독교총연합회 총회가 하늘샘교회에서 열렸고, 이성수 목사가 제55대 대표회장 임기를 마쳤습니다.</p></li>
-    <li><figure><img src="img/pastor_wide.webp" alt="충청연회 감독 시무예배에서 설교하는 이성수 목사" loading="lazy"></figure><p class="d">2026</p><h3>충청연회 제15대 감독</h3><p>이성수 목사가 기독교대한감리회 충청연회 감독으로 취임했습니다.</p></li>
+    <li><p class="d">2026</p><h3>충청연회 제15대 감독</h3><p>이성수 목사가 기독교대한감리회 충청연회 감독으로 취임했습니다.</p></li>
     <li class="hl"><p class="d">2028. 7. 6.</p><h3>창립 만 125년</h3><p>교단 주소록 설립일 기준. 기념예배 날짜는 교회가 정합니다.</p></li>
   </ol>
   <p class="wrap src">출처: 하늘샘교회 홈페이지 교회역사 화보(2015 게시) 사진 캡션, 기교 교회주소록, 기독일보 2022. 8. 7., 국민일보 2025. 11. 17., 노컷뉴스 2026. 12. 15. 1919년과 ‘천안 첫’ 표현은 교회의 서술입니다.</p>
@@ -169,15 +164,15 @@
       <p class="q">“하늘샘 교회는 1903년 민족의 선구자 윤치호박사가 천안 군수로 부임하여 가정 예배를 드리며 시작되었습니다.”<span>하늘샘교회 홈페이지 · 인사말과 교회소개</span></p>
     </div>
     <div class="era-img">
-      <figure class="lead-ph"><img src="img/p_yun.webp?v=2" data-lb alt="윤치호 초상(1945)" loading="lazy"><figcaption><b>윤치호(1865~1945)</b> 위키백과 공개 파일(1945 촬영)</figcaption></figure>
+      <figure class="lead-ph"><img class="half" style="width:250px" src="img/p_yun.webp?v=2" data-lb alt="윤치호 초상(1945)" loading="lazy"><figcaption><b>윤치호(1865~1945)</b> 위키백과 공개 파일(1945 촬영)</figcaption></figure>
       <ul class="mission" aria-label="화보가 소개한 선교사들">
-        <li><img src="img/pt/m_scranton.webp" data-lb alt="스크랜턴 선교사 초상" loading="lazy"><b>스크랜턴</b><span>시란돈(施蘭敦)</span></li>
-        <li><img src="img/pt/m_scranton_m.webp" data-lb alt="스크랜턴 대부인 초상" loading="lazy"><b>스크랜턴 대부인</b><span>1832~1909</span></li>
-        <li><img src="img/pt/m_swearer.webp" data-lb alt="스웨어러 선교사 초상" loading="lazy"><b>스웨어러</b><span>서원보(徐元輔)</span></li>
-        <li><img src="img/pt/m_cable.webp" data-lb alt="케이블 선교사 초상" loading="lazy"><b>케이블</b><span>기이부(奇怡富)</span></li>
-        <li><img src="img/pt/m_sharp.webp" data-lb alt="샤프 선교사 초상" loading="lazy"><b>샤프</b><span>1872~1906</span></li>
-        <li><img src="img/pt/m_hammond.webp" data-lb alt="사애리시 선교사 초상" loading="lazy"><b>사애리시</b><span>해먼드(史愛理施)</span></li>
-        <li><img src="img/pt/m_williams.webp" data-lb alt="우리암 선교사 초상" loading="lazy"><b>윌리엄스</b><span>우리암(禹利巖)</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_scranton.webp" data-lb alt="스크랜턴 선교사 초상" loading="lazy"><b>스크랜턴</b><span>시란돈(施蘭敦)</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_scranton_m.webp" data-lb alt="스크랜턴 대부인 초상" loading="lazy"><b>스크랜턴 대부인</b><span>1832~1909</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_swearer.webp" data-lb alt="스웨어러 선교사 초상" loading="lazy"><b>스웨어러</b><span>서원보(徐元輔)</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_cable.webp" data-lb alt="케이블 선교사 초상" loading="lazy"><b>케이블</b><span>기이부(奇怡富)</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_sharp.webp" data-lb alt="샤프 선교사 초상" loading="lazy"><b>샤프</b><span>1872~1906</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_hammond.webp" data-lb alt="사애리시 선교사 초상" loading="lazy"><b>사애리시</b><span>해먼드(史愛理施)</span></li>
+        <li><img class="half" style="width:55px" src="img/pt/m_williams.webp" data-lb alt="우리암 선교사 초상" loading="lazy"><b>윌리엄스</b><span>우리암(禹利巖)</span></li>
       </ul>
       <p class="src">선교사 초상과 이름: 하늘샘교회 홈페이지 교회역사 화보 ‘선교여명의 시대’</p>
     </div>
@@ -192,13 +187,10 @@
       <p class="q">“1918년 천안 최초의 영어학원을 설립했으며 1922년에는 천안 최초의 유치원을 설립했다.”<span>이성수 목사 · 기독일보 2022. 8. 7. · 교회의 설명이며 다른 기록과 대조 전</span></p>
     </div>
     <div class="era-img sheet-ph">
-      <figure><img src="img/a/a1930.webp" data-lb alt="1930년 피도스 선교사 부흥집회" loading="lazy"><figcaption><b>1930</b>피도스 선교사 부흥집회</figcaption></figure>
-      <figure><img src="img/a/a1940.webp" data-lb alt="1940년 천안지방사경회" loading="lazy"><figcaption><b>1940. 1.</b>조선감리회 중부연회 천안지방사경회</figcaption></figure>
-      <figure><img src="img/w1942.webp" data-lb alt="1942년 교회당 결혼식" loading="lazy"><figcaption><b>1942. 3. 13.</b>교회당에서 올린 신식 결혼식</figcaption></figure>
-      <figure><img src="img/k1944.webp" data-lb alt="1944년 유치원 졸업앨범" loading="lazy"><figcaption><b>1944</b>제일유치원(당시 천안유치원) 제23회 졸업앨범</figcaption></figure>
-      <figure><img src="img/a/a1946.webp" data-lb alt="1946년 소년부 학생들" loading="lazy"><figcaption><b>1946</b>청소년부(소년부) 학생들</figcaption></figure>
-      <figure><img src="img/s1947.webp" data-lb alt="1947년 성성학원 졸업" loading="lazy"><figcaption><b>1947</b>성성학원 9회 졸업</figcaption></figure>
-      <figure><img src="img/a/a1949.webp" data-lb alt="1949년 유년부 교사들" loading="lazy"><figcaption><b>1949. 7.</b>어린이부(유년부) 교사들</figcaption></figure>
+      <figure><img class="half" style="width:230px" src="img/a/a1930.webp" data-lb alt="1930년 피도스 선교사 부흥집회" loading="lazy"><figcaption><b>1930</b>피도스 선교사 부흥집회</figcaption></figure>
+      <figure><img class="half" style="width:230px" src="img/a/a1940.webp" data-lb alt="1940년 천안지방사경회" loading="lazy"><figcaption><b>1940. 1.</b>조선감리회 중부연회 천안지방사경회</figcaption></figure>
+      <figure><img class="half" style="width:162px" src="img/w1942.webp" data-lb alt="1942년 교회당 결혼식" loading="lazy"><figcaption><b>1942. 3. 13.</b>교회당에서 올린 신식 결혼식</figcaption></figure>
+      <figure><img class="half" style="width:170px" src="img/k1944.webp" data-lb alt="1944년 유치원 졸업앨범" loading="lazy"><figcaption><b>1944</b>제일유치원(당시 천안유치원) 제23회 졸업앨범</figcaption></figure>
     </div>
   </article>
 </section>
@@ -216,9 +208,9 @@
       </div>
     </div>
     <div class="three">
-      <article class="rv"><img src="img/pt/shinhs.webp" data-lb alt="신홍식 목사 초상" loading="lazy"><div><p class="era-y">1908 시무</p><h3>신홍식 <small>申洪植</small></h3><p>민족대표 33인. 교회 역대교역자 소개에 이 교회에서 시무한 목회자로 적혀 있습니다.</p></div></article>
-      <article class="rv d1"><img src="img/pt/choism.webp" data-lb alt="최성모 목사 초상" loading="lazy"><div><p class="era-y">1927 시무</p><h3>최성모 <small>崔聖模</small></h3><p>민족대표 33인. 교회는 1927년 이 교회 강단에 섰다고 기록합니다.</p></div></article>
-      <article class="rv d2"><img src="img/pt/shinsg.webp" data-lb alt="신석구 목사 초상" loading="lazy"><div><p class="era-y">1935 시무</p><h3>신석구 <small>申錫九</small></h3><p>민족대표 33인. 교회는 1935년 이 교회 강단에 섰다고 기록합니다.</p></div></article>
+      <article class="rv"><img class="half" style="width:87px" src="img/pt/shinhs.webp" data-lb alt="신홍식 목사 초상" loading="lazy"><div><p class="era-y">1908 시무</p><h3>신홍식 <small>申洪植</small></h3><p>민족대표 33인. 교회 역대교역자 소개에 이 교회에서 시무한 목회자로 적혀 있습니다.</p></div></article>
+      <article class="rv d1"><img class="half" style="width:87px" src="img/pt/choism.webp" data-lb alt="최성모 목사 초상" loading="lazy"><div><p class="era-y">1927 시무</p><h3>최성모 <small>崔聖模</small></h3><p>민족대표 33인. 교회는 1927년 이 교회 강단에 섰다고 기록합니다.</p></div></article>
+      <article class="rv d2"><img class="half" style="width:88px" src="img/pt/shinsg.webp" data-lb alt="신석구 목사 초상" loading="lazy"><div><p class="era-y">1935 시무</p><h3>신석구 <small>申錫九</small></h3><p>민족대표 33인. 교회는 1935년 이 교회 강단에 섰다고 기록합니다.</p></div></article>
     </div>
     <p class="src">출처: 하늘샘교회 홈페이지 인사말·역대교역자 소개, 기독일보 2022. 8. 7. 만세운동 주도와 시무 연도는 교회 기록을 옮긴 것으로, 국가보훈부 공훈 자료와 대조한 뒤 확정합니다.</p>
   </div>
@@ -234,14 +226,10 @@
       <p class="q">“천안의 상징적인 교회로서의 역할을 감당해나가며, 학원선교, 사회선교, 청년선도 및 지역사회에서 다양한 역량을 발휘하며 많은 역할을 드러냈다.”<span>하늘샘교회 홈페이지 · 교회역사 ‘제2성전시대’</span></p>
     </div>
     <div class="era-img sheet-ph">
-      <figure><img src="img/a/a1950w.webp" data-lb alt="제2성전 내부 결혼식 장면" loading="lazy"><figcaption><b>1950년대</b>제2성전 내부(결혼식 장면)</figcaption></figure>
-      <figure><img src="img/m1952.webp" data-lb alt="1952년 여름성경학교" loading="lazy"><figcaption><b>1952</b>벽돌 예배당 앞 여름성경학교</figcaption></figure>
-      <figure><img src="img/tower1952.webp" data-lb alt="1952년 찬양대와 종탑" loading="lazy"><figcaption><b>1952</b>찬양대와 뾰족 종탑</figcaption></figure>
-      <figure><img src="img/a/a1953.webp" data-lb alt="1953년 성실고등공민학교" loading="lazy"><figcaption><b>1953. 5. 15.</b>천안성실고등공민학교 교직원과 학생</figcaption></figure>
-      <figure><img src="img/a/a1954.webp" data-lb alt="1954년 성탄절 성극" loading="lazy"><figcaption><b>1954. 12.</b>성탄절 성극 ‘모세’</figcaption></figure>
-      <figure><img src="img/a/a1960.webp" data-lb alt="1960년 어린이부 교사들" loading="lazy"><figcaption><b>1960</b>어린이부 교사들</figcaption></figure>
-      <figure><img src="img/city1960.webp" data-lb alt="1960년대 천안 시가지" loading="lazy"><figcaption><b>1960년대</b>천안 시가지와 교회 종탑</figcaption></figure>
-      <figure><img src="img/a/a1968.webp" data-lb alt="1968년 봄 야유회" loading="lazy"><figcaption><b>1968. 5. 11.</b>봄 야유회</figcaption></figure>
+      <figure><img class="half" style="width:171px" src="img/m1952.webp" data-lb alt="1952년 여름성경학교" loading="lazy"><figcaption><b>1952</b>벽돌 예배당 앞 여름성경학교</figcaption></figure>
+      <figure><img class="half" style="width:124px" src="img/tower1952.webp" data-lb alt="1952년 찬양대와 종탑" loading="lazy"><figcaption><b>1952</b>찬양대와 뾰족 종탑</figcaption></figure>
+      <figure><img class="half" style="width:176px" src="img/a/a1953.webp" data-lb alt="1953년 성실고등공민학교" loading="lazy"><figcaption><b>1953. 5. 15.</b>천안성실고등공민학교 교직원과 학생</figcaption></figure>
+      <figure><img class="half" style="width:170px" src="img/city1960.webp" data-lb alt="1960년대 천안 시가지" loading="lazy"><figcaption><b>1960년대</b>천안 시가지와 교회 종탑</figcaption></figure>
     </div>
   </article>
 
@@ -253,11 +241,9 @@
       <p>1973년 제3성전에 입당했습니다. 화보는 입당예배 테이프 커팅 직전 장면과 입당예배 뒤의 단체 사진, 같은 해 찬양대 사진을 나란히 싣고, 교회 연혁은 이 예배당을 “당시의 시대로 볼 때 천안지역의 자부심”이었다고 적습니다. 연혁은 이 시기 교회가 천안시기독교연합회, 천안기독실업인회, 천안와이즈맨, 농아교회, 청소년선도협의회 같은 지역 활동을 이끌었다고 적습니다. 1980년 신년예배 사진에는 성탄 장식이 걸린 높은 천장의 예배당이 가득 차 있습니다.</p>
     </div>
     <div class="era-img sheet-ph">
-      <figure><img src="img/a/a1973t.webp" data-lb alt="1973년 제3성전 입당예배 테이프 커팅 전" loading="lazy"><figcaption><b>1973</b>제3성전 입당예배 테이프 커팅 전</figcaption></figure>
-      <figure><img src="img/d1973.webp" data-lb alt="1973년 입당예배 후" loading="lazy"><figcaption><b>1973</b>입당예배 후</figcaption></figure>
-      <figure><img src="img/a/a1973c.webp" data-lb alt="1973년 찬양대" loading="lazy"><figcaption><b>1973</b>찬양대</figcaption></figure>
-      <figure class="wide"><img src="img/a/a1980.webp" data-lb alt="1980년 신년예배 후 예배당에 모인 교인들" loading="lazy"><figcaption><b>1980. 1.</b>신년예배 후</figcaption></figure>
-      <figure><img src="img/a/a1980p.webp" data-lb alt="1980년 전교인 야유회" loading="lazy"><figcaption><b>1980. 6.</b>전교인 야유회</figcaption></figure>
+      <figure><img class="half" style="width:165px" src="img/a/a1973t.webp" data-lb alt="1973년 제3성전 입당예배 테이프 커팅 전" loading="lazy"><figcaption><b>1973</b>제3성전 입당예배 테이프 커팅 전</figcaption></figure>
+      <figure><img class="half" style="width:154px" src="img/d1973.webp" data-lb alt="1973년 입당예배 후" loading="lazy"><figcaption><b>1973</b>입당예배 후</figcaption></figure>
+      <figure class="wide"><img class="half" style="width:294px" src="img/a/a1980.webp" data-lb alt="1980년 신년예배 후 예배당에 모인 교인들" loading="lazy"><figcaption><b>1980. 1.</b>신년예배 후</figcaption></figure>
     </div>
   </article>
 
@@ -270,11 +256,10 @@
       <p class="q">“기도하는 중에 그 꿈을 실현해나갔던 시기였다.”<span>하늘샘교회 홈페이지 · 교회역사 ‘제4성전시대’</span></p>
     </div>
     <div class="era-img sheet-ph">
-      <figure><img src="img/a/a1985.webp" data-lb alt="1985년 제일유치원 가을운동회" loading="lazy"><figcaption><b>1985. 10.</b>제일유치원 가을운동회</figcaption></figure>
-      <figure><img src="img/a/a1989.webp" data-lb alt="1989년 전교인 기념촬영" loading="lazy"><figcaption><b>1989. 12. 25.</b>전교인 기념촬영</figcaption></figure>
-      <figure><img src="img/a/a1992p.webp" data-lb alt="1992년 필리핀 선교지 탐방" loading="lazy"><figcaption><b>1992. 1.</b>필리핀 선교지 탐방</figcaption></figure>
-      <figure class="wide"><img src="img/d1992.webp" data-lb alt="1992년 한·비 연합기도성회" loading="lazy"><figcaption><b>1992. 5.</b>한·비 연합기도성회, 제4성전</figcaption></figure>
-      <figure><img src="img/a/a1994.webp" data-lb alt="1994년 장로 전도사 은퇴찬하와 권사임명" loading="lazy"><figcaption><b>1994. 4. 5.</b>장로·전도사 은퇴찬하와 권사임명</figcaption></figure>
+      <figure><img class="half" style="width:176px" src="img/a/a1985.webp" data-lb alt="1985년 제일유치원 가을운동회" loading="lazy"><figcaption><b>1985. 10.</b>제일유치원 가을운동회</figcaption></figure>
+      <figure><img class="half" style="width:187px" src="img/a/a1989.webp" data-lb alt="1989년 전교인 기념촬영" loading="lazy"><figcaption><b>1989. 12. 25.</b>전교인 기념촬영</figcaption></figure>
+      <figure><img class="half" style="width:152px" src="img/a/a1992p.webp" data-lb alt="1992년 필리핀 선교지 탐방" loading="lazy"><figcaption><b>1992. 1.</b>필리핀 선교지 탐방</figcaption></figure>
+      <figure class="wide"><img class="half" style="width:302px" src="img/d1992.webp" data-lb alt="1992년 한·비 연합기도성회" loading="lazy"><figcaption><b>1992. 5.</b>한·비 연합기도성회, 제4성전</figcaption></figure>
     </div>
   </article>
 
@@ -287,11 +272,10 @@
       <p class="q">“대명교회와 통합을 하게 되면서 새로운 부흥의 전기를 맞이하게 된다.”<span>하늘샘교회 홈페이지 · 교회역사 ‘제3차부흥시대(통합과 성장)’</span></p>
     </div>
     <div class="era-img sheet-ph">
-      <figure><img src="img/a/a2000.webp" data-lb alt="2000년 원로목사 추대 및 부임 축하예배" loading="lazy"><figcaption><b>2000. 4. 2.</b>원로목사 추대 및 부임 축하예배</figcaption></figure>
-      <figure><img src="img/a/a2004.webp" data-lb alt="2004년 사랑의 장기기증 서약서 봉헌" loading="lazy"><figcaption><b>2004. 12. 25.</b>사랑의 장기기증 서약서 봉헌</figcaption></figure>
-      <figure><img src="img/a/a2006.webp" data-lb alt="2006년 성탄절 칸타타" loading="lazy"><figcaption><b>2006. 12. 25.</b>성탄절 칸타타</figcaption></figure>
-      <figure><img src="img/a/a2008m.webp" data-lb alt="2008년 문화동 성전 현대예배" loading="lazy"><figcaption><b>2008</b>문화동 성전 현대예배</figcaption></figure>
-      <figure class="wide"><img src="img/a/a2008l.webp" data-lb alt="2008년 10월 26일 문화동 성전 마지막 예배" loading="lazy"><figcaption><b>2008. 10. 26.</b>문화동 성전 마지막 예배 · 원본에 촬영자 표기</figcaption></figure>
+      <figure><img class="half" style="width:158px" src="img/a/a2000.webp" data-lb alt="2000년 원로목사 추대 및 부임 축하예배" loading="lazy"><figcaption><b>2000. 4. 2.</b>원로목사 추대 및 부임 축하예배</figcaption></figure>
+      <figure><img class="half" style="width:246px" src="img/a/a2004.webp" data-lb alt="2004년 사랑의 장기기증 서약서 봉헌" loading="lazy"><figcaption><b>2004. 12. 25.</b>사랑의 장기기증 서약서 봉헌</figcaption></figure>
+      <figure><img class="half" style="width:173px" src="img/a/a2006.webp" data-lb alt="2006년 성탄절 칸타타" loading="lazy"><figcaption><b>2006. 12. 25.</b>성탄절 칸타타</figcaption></figure>
+      <figure class="wide"><img class="half" style="width:175px" src="img/a/a2008l.webp" data-lb alt="2008년 10월 26일 문화동 성전 마지막 예배" loading="lazy"><figcaption><b>2008. 10. 26.</b>문화동 성전 마지막 예배 · 원본에 촬영자 표기</figcaption></figure>
     </div>
   </article>
   <p class="wrap src era-src">사진: 하늘샘교회 홈페이지 교회역사 화보(2015 게시)에서 사진별로 옮겼습니다. 캡션의 날짜와 행사명은 화보 표기를 따랐고, 원본 사진은 교회 소장본으로 바꿀 예정입니다.</p>
@@ -308,21 +292,21 @@
       <p class="lead rv d2">교회 홈페이지 ‘역대교역자 소개’에 실린 순서 그대로입니다. 대수와 재임 기간은 교회 기록과 대조해 채울 자리로 비워 두었습니다. 6·25 때 순교했다고 교회가 기록한 두 분(김유순·박만춘 목사)에는 작은 표시를 달았습니다.</p>
     </div>
     <ol class="sh-grid">
-      <li class="rv"><img src="img/pt/shinhs.webp" data-lb alt="신홍식 목사" loading="lazy"><b>신홍식 목사</b><span>1908 시무 · 민족대표</span></li>
-      <li class="rv"><img src="img/pt/ahn.webp" data-lb alt="안창호 목사" loading="lazy"><b>안창호 목사</b><span>1916 부임 · 사직동</span></li>
-      <li class="rv"><img src="img/pt/parkwb.webp" data-lb alt="박원백 목사" loading="lazy"><b>박원백 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/choism.webp" data-lb alt="최성모 목사" loading="lazy"><b>최성모 목사</b><span>1927 시무 · 민족대표</span></li>
-      <li class="rv"><img src="img/pt/kimys.webp" data-lb alt="김유순 목사" loading="lazy"><b>김유순 목사</b><span class="mt">6·25 순교(교회 기록)</span></li>
-      <li class="rv"><img src="img/pt/shinsg.webp" data-lb alt="신석구 목사" loading="lazy"><b>신석구 목사</b><span>1935 시무 · 민족대표</span></li>
-      <li class="rv"><img src="img/pt/leecg.webp" data-lb alt="이천국 목사" loading="lazy"><b>이천국 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/parkmc.webp" data-lb alt="박만춘 목사" loading="lazy"><b>박만춘 목사</b><span class="mt">6·25 순교(교회 기록)</span></li>
-      <li class="rv"><img src="img/pt/kimyb.webp" data-lb alt="김영배 목사" loading="lazy"><b>김영배 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/yoncb.webp" data-lb alt="윤춘병 감독" loading="lazy"><b>윤춘병 감독</b><span>화보 표기 ‘성실학교’</span></li>
-      <li class="rv"><img src="img/pt/hangm.webp" data-lb alt="한기모 목사" loading="lazy"><b>한기모 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/jusg.webp" data-lb alt="주상근 목사" loading="lazy"><b>주상근 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/leegs.webp" data-lb alt="이강산 목사" loading="lazy"><b>이강산 목사</b><span>재임 확인 중</span></li>
-      <li class="rv"><img src="img/pt/jogh.webp" data-lb alt="조계환 목사" loading="lazy"><b>조계환 목사</b><span>재임 확인 중</span></li>
-      <li class="rv now"><img src="img/pt/leess.webp" data-lb alt="이성수 목사" loading="lazy"><b>이성수 목사</b><span>2000 부임 · 현 담임</span></li>
+      <li class="rv"><img class="half" style="width:87px" src="img/pt/shinhs.webp" data-lb alt="신홍식 목사" loading="lazy"><b>신홍식 목사</b><span>1908 시무 · 민족대표</span></li>
+      <li class="rv"><img class="half" style="width:87px" src="img/pt/ahn.webp" data-lb alt="안창호 목사" loading="lazy"><b>안창호 목사</b><span>1916 부임 · 사직동</span></li>
+      <li class="rv"><img class="half" style="width:82px" src="img/pt/parkwb.webp" data-lb alt="박원백 목사" loading="lazy"><b>박원백 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:87px" src="img/pt/choism.webp" data-lb alt="최성모 목사" loading="lazy"><b>최성모 목사</b><span>1927 시무 · 민족대표</span></li>
+      <li class="rv"><img class="half" style="width:81px" src="img/pt/kimys.webp" data-lb alt="김유순 목사" loading="lazy"><b>김유순 목사</b><span class="mt">6·25 순교(교회 기록)</span></li>
+      <li class="rv"><img class="half" style="width:88px" src="img/pt/shinsg.webp" data-lb alt="신석구 목사" loading="lazy"><b>신석구 목사</b><span>1935 시무 · 민족대표</span></li>
+      <li class="rv"><img class="half" style="width:89px" src="img/pt/leecg.webp" data-lb alt="이천국 목사" loading="lazy"><b>이천국 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:80px" src="img/pt/parkmc.webp" data-lb alt="박만춘 목사" loading="lazy"><b>박만춘 목사</b><span class="mt">6·25 순교(교회 기록)</span></li>
+      <li class="rv"><img class="half" style="width:89px" src="img/pt/kimyb.webp" data-lb alt="김영배 목사" loading="lazy"><b>김영배 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:82px" src="img/pt/yoncb.webp" data-lb alt="윤춘병 감독" loading="lazy"><b>윤춘병 감독</b><span>화보 표기 ‘성실학교’</span></li>
+      <li class="rv"><img class="half" style="width:88px" src="img/pt/hangm.webp" data-lb alt="한기모 목사" loading="lazy"><b>한기모 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:88px" src="img/pt/jusg.webp" data-lb alt="주상근 목사" loading="lazy"><b>주상근 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:82px" src="img/pt/leegs.webp" data-lb alt="이강산 목사" loading="lazy"><b>이강산 목사</b><span>재임 확인 중</span></li>
+      <li class="rv"><img class="half" style="width:88px" src="img/pt/jogh.webp" data-lb alt="조계환 목사" loading="lazy"><b>조계환 목사</b><span>재임 확인 중</span></li>
+      <li class="rv now"><img class="half" style="width:83px" src="img/pt/leess.webp" data-lb alt="이성수 목사" loading="lazy"><b>이성수 목사</b><span>2000 부임 · 현 담임</span></li>
     </ol>
     <div class="sh-now rv">
       <img src="img/pastor_wide.webp" alt="충청연회 감독 시무예배에서 설교하는 이성수 목사" loading="lazy">
@@ -357,9 +341,9 @@
         <p class="rv">1997년 9월, 이성수 목사는 천안에서 대명교회를 개척했습니다. 화보는 창립예배, 첫 부활절, 창립 2주년 기념행사의 사진을 ‘제3차 부흥시대, 대명교회’라는 별도의 장으로 남겼습니다. 94년 된 교회의 연혁 한가운데에 2년 된 교회의 장이 들어 있는 셈입니다.</p>
         <p class="rv d1">2000년 4월 2일, 원로목사 추대와 새 담임목사 부임을 함께 축하하는 예배로 두 교회는 하나가 되었습니다. 그리고 8년 뒤 구룡동으로 옮기며 ‘하늘샘’이라는 새 이름을 지었습니다. 오래된 물줄기와 새 물줄기가 만난 자리, 이 교회만의 이야기입니다.</p>
         <div class="cf-ph">
-          <figure class="rv"><img src="img/a/a1997.webp" data-lb alt="1997년 대명교회 창립" loading="lazy"><figcaption><b>1997. 9.</b>대명교회 창립</figcaption></figure>
-          <figure class="rv d1"><img src="img/a/a1999e.webp" data-lb alt="1999년 부활절예배" loading="lazy"><figcaption><b>1999. 4. 4.</b>부활절예배</figcaption></figure>
-          <figure class="rv d2"><img src="img/a/a1999.webp" data-lb alt="1999년 대명감리교회 창립 2주년 예배" loading="lazy"><figcaption><b>1999. 9. 5.</b>대명감리교회 창립 2주년 예배</figcaption></figure>
+          <figure class="rv"><img class="half" style="width:154px" src="img/a/a1997.webp" data-lb alt="1997년 대명교회 창립" loading="lazy"><figcaption><b>1997. 9.</b>대명교회 창립</figcaption></figure>
+          <figure class="rv d1"><img class="half" style="width:223px" src="img/a/a1999e.webp" data-lb alt="1999년 부활절예배" loading="lazy"><figcaption><b>1999. 4. 4.</b>부활절예배</figcaption></figure>
+          <figure class="rv d2"><img class="half" style="width:234px" src="img/a/a1999.webp" data-lb alt="1999년 대명감리교회 창립 2주년 예배" loading="lazy"><figcaption><b>1999. 9. 5.</b>대명감리교회 창립 2주년 예배</figcaption></figure>
         </div>
       </div>
     </div>
@@ -373,18 +357,18 @@
     <p class="kicker rv">다섯 자리의 예배당</p>
     <h2 class="h2 rv d1">예배당이 섰던<br>다섯 자리</h2>
     <ol class="pl">
-      <li class="rv"><div class="pl-ph none"><span>사직동 제1성전 사진은<br>교회 소장 자료로 채웁니다</span></div><p class="n">첫째 자리 · 1916</p><h3>사직동 제1성전</h3><p>안창호 목사 부임과 함께 세운 첫 예배당.</p></li>
-      <li class="rv d1"><div class="pl-ph"><img src="img/tower1952.webp" data-lb alt="문화동 벽돌 예배당 종탑과 찬양대" loading="lazy"></div><p class="n">둘째 자리 · 1950</p><h3>문화동 109번지</h3><p>빨간 벽돌 2층 예배당과 뾰족 종탑.</p></li>
-      <li class="rv d2"><div class="pl-ph"><img src="img/a/a1973t.webp" data-lb alt="제3성전 입당" loading="lazy"></div><p class="n">셋째 자리 · 1973</p><h3>제3성전</h3><p>“당시 천안지역의 자부심”(교회 연혁).</p></li>
-      <li class="rv d3"><div class="pl-ph"><img src="img/d1992.webp" data-lb alt="제4성전 대성전" loading="lazy"></div><p class="n">넷째 자리 · 1981</p><h3>제4성전</h3><p>연건평 1,800평, 3,000석 대성전.</p></li>
-      <li class="rv d4"><div class="pl-ph"><img src="img/tower2008.webp" data-lb alt="구룡동 본관과 철골 탑 공사" loading="lazy"></div><p class="n">다섯째 자리 · 2008</p><h3>구룡동 통샘골</h3><p>풍세로 708, 체육관형 본관과 철골 탑.</p></li>
+      <li class="rv"><div class="pl-ph pl-later"><p class="pl-lt">정식판에서 교회 원본으로 채울 자리</p><p>사직동 제1성전(1916) 사진과 위치</p></div><p class="n">첫째 자리 · 1916</p><h3>사직동 제1성전</h3><p>안창호 목사 부임과 함께 세운 첫 예배당.</p></li>
+      <li class="rv d1"><div class="pl-ph"><img class="half" style="width:124px" src="img/tower1952.webp" data-lb alt="문화동 벽돌 예배당 종탑과 찬양대" loading="lazy"></div><p class="n">둘째 자리 · 1950</p><h3>문화동 109번지</h3><p>빨간 벽돌 2층 예배당과 뾰족 종탑.</p></li>
+      <li class="rv d2"><div class="pl-ph"><img class="half" style="width:165px" src="img/a/a1973t.webp" data-lb alt="제3성전 입당" loading="lazy"></div><p class="n">셋째 자리 · 1973</p><h3>제3성전</h3><p>“당시 천안지역의 자부심”(교회 연혁).</p></li>
+      <li class="rv d3"><div class="pl-ph"><img class="half" style="width:302px" src="img/d1992.webp" data-lb alt="제4성전 대성전" loading="lazy"></div><p class="n">넷째 자리 · 1981</p><h3>제4성전</h3><p>연건평 1,800평, 3,000석 대성전.</p></li>
+      <li class="rv d4"><div class="pl-ph"><img class="half" style="width:115px" src="img/tower2008.webp" data-lb alt="구룡동 본관과 철골 탑 공사" loading="lazy"></div><p class="n">다섯째 자리 · 2008</p><h3>구룡동 통샘골</h3><p>풍세로 708, 체육관형 본관과 철골 탑.</p></li>
     </ol>
     <p class="note rv">제2·3·4성전이 문화동의 같은 터였는지, 1903년 예배처소의 위치는 교회 확인 후 채웁니다.</p>
     <div class="build">
       <figure class="b-main rv"><img src="img/front2.webp" alt="하늘샘교회 본관 정면과 철골 탑" loading="lazy"><figcaption>구룡동 본관 정면 · 교회 홈페이지 교회 소개 사진</figcaption></figure>
       <div class="b-steps">
-        <figure class="rv"><img src="img/a/a2007.webp" data-lb alt="2007년 기공예배" loading="lazy"><figcaption><b>2007</b>기공예배 · 당시 이름 천안제일레포츠문화교회</figcaption></figure>
-        <figure class="rv d1"><img src="img/a/a2008b.webp" data-lb alt="2008년 공사 중인 본관과 탑" loading="lazy"><figcaption><b>2008</b>모습을 갖춰 가는 본관과 탑</figcaption></figure>
+        <figure class="rv"><img class="half" style="width:245px" src="img/a/a2007.webp" data-lb alt="2007년 기공예배" loading="lazy"><figcaption><b>2007</b>기공예배 · 당시 이름 천안제일레포츠문화교회</figcaption></figure>
+        <figure class="rv d1"><img class="half" style="width:143px" src="img/a/a2008b.webp" data-lb alt="2008년 공사 중인 본관과 탑" loading="lazy"><figcaption><b>2008</b>모습을 갖춰 가는 본관과 탑</figcaption></figure>
         <p class="rv d2">2007년 구룡동 564-12번지에서 기공해 지하 2층, 지상 1층의 ‘컨버징처치’를 지었습니다. 둥근 지붕 아래 본당은 평일에는 체육관이 됩니다. 2008년 10월 입당했습니다.</p>
       </div>
     </div>
@@ -439,9 +423,9 @@
     <p class="kicker rv">목소리로 듣는 하늘샘</p>
     <h2 class="h2 rv d1">지금 이 교회의 목소리</h2>
     <div class="vids">
-      <figure class="rv"><div class="yt" data-yt="0Pv2aVoHUjs" role="button" tabindex="0" aria-label="3분설교 승리를 주신 하나님께 감사 재생"><img src="img/v_0Pv2aVoHUjs.webp" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>[3분설교] 승리를 주신 하나님께 감사</b>2026. 12. 13. · 고전 15:57</figcaption></figure>
-      <figure class="rv d1"><div class="yt" data-yt="xbcXWrSlaEk" role="button" tabindex="0" aria-label="2026 하늘샘교회 어웨이크 집회 실황 재생"><img src="img/v_xbcXWrSlaEk.webp" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>어웨이크 집회 실황</b>2026. 12. 5.</figcaption></figure>
-      <figure class="rv d2"><div class="yt" data-yt="l0RH_--nMkk" role="button" tabindex="0" aria-label="하늘찬양대 하늘의 기적 재생"><img src="img/v_l0RH_--nMkk.webp" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>[하늘찬양대] 하늘의 기적</b>2026. 12. 13.</figcaption></figure>
+      <figure class="rv"><div class="yt" data-yt="0Pv2aVoHUjs" role="button" tabindex="0" aria-label="3분설교 승리를 주신 하나님께 감사 재생"><img src="img/v_0Pv2aVoHUjs.webp?v=5" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>[3분설교] 승리를 주신 하나님께 감사</b>2026. 12. 13. · 고전 15:57</figcaption></figure>
+      <figure class="rv d1"><div class="yt" data-yt="xbcXWrSlaEk" role="button" tabindex="0" aria-label="2026 하늘샘교회 어웨이크 집회 실황 재생"><img src="img/v_xbcXWrSlaEk.webp?v=5" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div><figcaption><b>어웨이크 집회 실황</b>2026. 12. 5.</figcaption></figure>
+      <figure class="rv d2"><div class="yt tcv" data-yt="l0RH_--nMkk" role="button" tabindex="0" aria-label="하늘찬양대 하늘의 기적 재생"><span class="tcv-k">하늘찬양대</span><span class="tcv-t">하늘의 기적</span><span class="play" aria-hidden="true"></span></div><figcaption><b>[하늘찬양대] 하늘의 기적</b>2026. 12. 13.</figcaption></figure>
     </div>
     <div class="later rv">
       <p class="lt-k">125주년 기념영상 촬영 후 이 자리에</p>
@@ -466,9 +450,9 @@
       <p class="score rv d2" aria-live="polite"><span id="qScore">0</span> / 5</p>
     </div>
     <ol class="qs">
-      <li data-a="1"><p class="qq">1. 교회가 시작이라고 소개하는 가정 예배는 몇 년의 일일까요?</p><div class="opts"><button type="button">1885년</button><button type="button">1903년</button><button type="button">1950년</button></div><p class="ex">1903년, 천안 군수 윤치호의 가정 예배입니다.</p></li>
-      <li data-a="2"><p class="qq">2. ‘하늘샘’이라는 이름은 어디에서 왔을까요?</p><div class="opts"><button type="button">하늘에서 내린 비</button><button type="button">교회 앞 연못</button><button type="button">동네 옛 이름 통샘골과 ‘샘의 근원’</button></div><p class="ex">구룡동의 옛 이름 ‘통샘골’과 ‘샘의 근원’이라는 뜻을 함께 담았습니다.</p></li>
-      <li data-a="0"><p class="qq">3. 1997년 이성수 목사가 개척해 2000년 천안제일교회와 하나가 된 교회는?</p><div class="opts"><button type="button">대명교회</button><button type="button">사직교회</button><button type="button">통샘교회</button></div><p class="ex">대명교회입니다. 두 물줄기가 2000년 4월 2일 만났습니다.</p></li>
+      <li data-a="2"><p class="qq">1. ‘하늘샘’이라는 이름은 어디에서 왔을까요?</p><div class="opts"><button type="button">하늘에서 내린 비</button><button type="button">교회 앞 연못</button><button type="button">동네 옛 이름 통샘골과 ‘샘의 근원’</button></div><p class="ex">구룡동의 옛 이름 ‘통샘골’과 ‘샘의 근원’이라는 뜻을 함께 담았습니다.</p></li>
+      <li data-a="0"><p class="qq">2. 1997년 이성수 목사가 개척해 2000년 천안제일교회와 하나가 된 교회는?</p><div class="opts"><button type="button">대명교회</button><button type="button">사직교회</button><button type="button">통샘교회</button></div><p class="ex">대명교회입니다. 두 물줄기가 2000년 4월 2일 만났습니다.</p></li>
+      <li data-a="1"><p class="qq">3. 교회가 시작이라고 소개하는 가정 예배는 몇 년의 일일까요?</p><div class="opts"><button type="button">1885년</button><button type="button">1903년</button><button type="button">1950년</button></div><p class="ex">1903년, 천안 군수 윤치호의 가정 예배입니다.</p></li>
       <li data-a="1"><p class="qq">4. 2008년 10월 26일에는 무슨 일이 있었을까요?</p><div class="opts"><button type="button">유치원 개원</button><button type="button">문화동 성전 마지막 예배</button><button type="button">125주년 기념예배</button></div><p class="ex">문화동 성전에서 마지막 예배를 드리고, 그달 구룡동으로 옮겼습니다.</p></li>
       <li data-a="2"><p class="qq">5. 구룡동 본당은 평일에 무엇으로 쓰일까요?</p><div class="opts"><button type="button">도서관</button><button type="button">주차장</button><button type="button">동호회가 쓰는 체육관</button></div><p class="ex">둥근 지붕의 본당은 평일에 지역 동호회와 문화교실이 쓰는 체육관입니다.</p></li>
     </ol>
@@ -481,7 +465,7 @@
     <div>
       <p class="kicker rv">2028. 7. 6.</p>
       <h2 class="h2 rv d1">만 125년이 되는 날까지</h2>
-      <p class="dd rv d2"><span id="dday">566</span><small>일</small></p>
+      <p class="dd rv d2"><span id="dday">565</span><small>일</small></p>
       <p class="lbl rv d2" id="ddayLbl">교단 주소록 설립일 1903년 7월 6일로부터 만 125년, 2028년 7월 6일(목)까지</p>
     </div>
     <ul class="plan rv d1">
@@ -535,6 +519,6 @@
     </div>
   </div>
 </footer>
-<script src="js/hs.js?v=1"></script>
+<script src="js/hs.js?v=5"></script>
 </body>
 </html>
